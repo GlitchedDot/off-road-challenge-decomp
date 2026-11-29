@@ -8040,7 +8040,9 @@
    "seg": "main",
    "vram": 2147868416,
    "rom": 387840,
-   "asm": "asm/nonmatchings/main/func_8005DF00.s"
+   "asm": "asm/nonmatchings/main/func_8005DF00.s",
+   "c": "src/main/func_8005DF00.c",
+   "own": {}
   },
   {
    "name": "func_8005DF50",
@@ -9211,7 +9213,9 @@
    "seg": "main",
    "vram": 2147907820,
    "rom": 427244,
-   "asm": "asm/nonmatchings/main/func_800678EC.s"
+   "asm": "asm/nonmatchings/main/func_800678EC.s",
+   "c": "src/main/func_800678EC.c",
+   "own": {}
   },
   {
    "name": "func_80067940",
