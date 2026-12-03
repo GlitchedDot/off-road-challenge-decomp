@@ -1,7 +1,7 @@
 # OFFROAD (decompilation)
 
 A matching decompilation of OFFROAD for the Nintendo 64, started with [decomp.wtf](https://decomp.wtf).
-301 of 1516 functions are C that compiles to exactly the original code; the rest are still assembly.
+330 of 1516 functions are C that compiles to exactly the original code; the rest are still assembly.
 `build.py` rebuilds the game from this tree and checks it against your original, byte for byte.
 
 ## Build
@@ -31,3 +31,4 @@ share it.
 ## Notes
 - `__lshrdi3`: kept as assembly, no longer matches
 - `__ashldi3`: kept as assembly, no longer matches
+- `func_80065754`: kept as assembly, its own data isn't laid out like the game's
