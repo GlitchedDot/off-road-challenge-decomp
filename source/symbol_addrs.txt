@@ -1248,6 +1248,7 @@ func_800684E0 = 0x800684E0; // type:func
 func_80068580 = 0x80068580; // type:func
 func_800685D0 = 0x800685D0; // type:func
 func_80068B44 = 0x80068B44; // type:func
+func_80068C00 = 0x80068C00; // type:func
 func_80068C34 = 0x80068C34; // type:func
 func_80068D3C = 0x80068D3C; // type:func
 processOffroadData = 0x80068D84; // type:func
