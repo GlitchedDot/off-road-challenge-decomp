@@ -26,7 +26,7 @@ glabel func_8030DCC0
     /* 38B648 8030DD18 00000000 */  nop
     /* 38B64C 8030DD1C 45010003 */  bc1t       .L8030DD2C
     /* 38B650 8030DD20 00808021 */   addu      $s0, $a0, $zero
-    /* 38B654 8030DD24 0C017464 */  jal        offroadSqrtf
+    /* 38B654 8030DD24 0C017464 */  jal        sqrt_f
     /* 38B658 8030DD28 00000000 */   nop
   .L8030DD2C:
     /* 38B65C 8030DD2C 46140300 */  add.s      $fa0, $fv0, $fs0
@@ -35,7 +35,7 @@ glabel func_8030DCC0
     /* 38B668 8030DD38 00000000 */  nop
     /* 38B66C 8030DD3C 45010004 */  bc1t       .L8030DD50
     /* 38B670 8030DD40 00000000 */   nop
-    /* 38B674 8030DD44 0C017464 */  jal        offroadSqrtf
+    /* 38B674 8030DD44 0C017464 */  jal        sqrt_f
     /* 38B678 8030DD48 00000000 */   nop
     /* 38B67C 8030DD4C 46000506 */  mov.s      $fs0, $fv0
   .L8030DD50:

@@ -292,7 +292,7 @@ glabel func_80016A28
     /* 17A90 80016E90 E7A00010 */  swc1       $fv0, 0x10($sp)
     /* 17A94 80016E94 E7A40018 */  swc1       $ft0, 0x18($sp)
     /* 17A98 80016E98 E7A6001C */  swc1       $ft1, 0x1C($sp)
-    /* 17A9C 80016E9C 0C017468 */  jal        D_8005D1A0_sqrtf
+    /* 17A9C 80016E9C 0C017468 */  jal        guFrustumF
     /* 17AA0 80016EA0 E7A20014 */   swc1      $fv1, 0x14($sp)
     /* 17AA4 80016EA4 3C028013 */  lui        $v0, %hi(D_8012C150)
     /* 17AA8 80016EA8 2442C150 */  addiu      $v0, $v0, %lo(D_8012C150)

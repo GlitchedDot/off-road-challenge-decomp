@@ -2336,7 +2336,7 @@ glabel func_8002601C
     /* 28EE4 800282E4 00000000 */  nop
     /* 28EE8 800282E8 45030004 */  bc1tl      .L800282FC
     /* 28EEC 800282EC E60000F4 */   swc1      $fv0, 0xF4($s0)
-    /* 28EF0 800282F0 0C017464 */  jal        offroadSqrtf
+    /* 28EF0 800282F0 0C017464 */  jal        sqrt_f
     /* 28EF4 800282F4 00000000 */   nop
     /* 28EF8 800282F8 E60000F4 */  swc1       $fv0, 0xF4($s0)
   .L800282FC:

@@ -1548,7 +1548,7 @@ glabel func_8000B570
     /* D87C 8000CC7C E6260000 */  swc1       $ft1, 0x0($s1)
     /* D880 8000CC80 45010004 */  bc1t       .L8000CC94
     /* D884 8000CC84 E6240008 */   swc1      $ft0, 0x8($s1)
-    /* D888 8000CC88 0C017464 */  jal        offroadSqrtf
+    /* D888 8000CC88 0C017464 */  jal        sqrt_f
     /* D88C 8000CC8C 00000000 */   nop
     /* D890 8000CC90 46000286 */  mov.s      $ft3, $fv0
   .L8000CC94:
@@ -2044,7 +2044,7 @@ glabel func_8000B570
     /* DFE8 8000D3E8 E6240000 */  swc1       $ft0, 0x0($s1)
     /* DFEC 8000D3EC 45010004 */  bc1t       .L8000D400
     /* DFF0 8000D3F0 E6220008 */   swc1      $fv1, 0x8($s1)
-    /* DFF4 8000D3F4 0C017464 */  jal        offroadSqrtf
+    /* DFF4 8000D3F4 0C017464 */  jal        sqrt_f
     /* DFF8 8000D3F8 00000000 */   nop
     /* DFFC 8000D3FC 46000186 */  mov.s      $ft1, $fv0
   .L8000D400:
