@@ -4,7 +4,7 @@ options:
   disassemble_all: true
   auto_decompile_empty_functions: false
   basename: offroad
-  target_path: baserom.z64
+  target_path: rom.z64
   elf_path: build/offroad.elf
   base_path: .
   platform: n64

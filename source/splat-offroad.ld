@@ -105,19 +105,19 @@ SECTIONS
     main_ROM_END = __romPos;
     main_VRAM_END = .;
 
-    _88BC0_ROM_START = __romPos;
-    _88BC0_VRAM = ADDR(._88BC0);
-    ._88BC0 main_VRAM_END : AT(_88BC0_ROM_START) SUBALIGN(16)
+    seg_88BC0_ROM_START = __romPos;
+    seg_88BC0_VRAM = ADDR(.seg_88BC0);
+    .seg_88BC0 main_VRAM_END : AT(seg_88BC0_ROM_START) SUBALIGN(16)
     {
         FILL(0x00000000);
-        _88BC0_DATA_START = .;
-        build/assets/88BC0.o(.data);
-        _88BC0_DATA_END = .;
-        _88BC0_DATA_SIZE = ABSOLUTE(_88BC0_DATA_END - _88BC0_DATA_START);
+        seg_88BC0_DATA_START = .;
+        build/assets/seg_88BC0.o(.data);
+        seg_88BC0_DATA_END = .;
+        seg_88BC0_DATA_SIZE = ABSOLUTE(seg_88BC0_DATA_END - seg_88BC0_DATA_START);
     }
-    __romPos += SIZEOF(._88BC0);
-    _88BC0_ROM_END = __romPos;
-    _88BC0_VRAM_END = .;
+    __romPos += SIZEOF(.seg_88BC0);
+    seg_88BC0_ROM_END = __romPos;
+    seg_88BC0_VRAM_END = .;
 
     code_8030CA40_ROM_START = __romPos;
     code_8030CA40_VRAM = ADDR(.code_8030CA40);
@@ -156,19 +156,19 @@ SECTIONS
     code_8030CA40_ROM_END = __romPos;
     code_8030CA40_VRAM_END = .;
 
-    _39A9E0_ROM_START = __romPos;
-    _39A9E0_VRAM = ADDR(._39A9E0);
-    ._39A9E0 : AT(_39A9E0_ROM_START) SUBALIGN(16)
+    seg_39A9E0_ROM_START = __romPos;
+    seg_39A9E0_VRAM = ADDR(.seg_39A9E0);
+    .seg_39A9E0 : AT(seg_39A9E0_ROM_START) SUBALIGN(16)
     {
         FILL(0x00000000);
-        _39A9E0_DATA_START = .;
-        build/assets/39A9E0.o(.data);
-        _39A9E0_DATA_END = .;
-        _39A9E0_DATA_SIZE = ABSOLUTE(_39A9E0_DATA_END - _39A9E0_DATA_START);
+        seg_39A9E0_DATA_START = .;
+        build/assets/seg_39A9E0.o(.data);
+        seg_39A9E0_DATA_END = .;
+        seg_39A9E0_DATA_SIZE = ABSOLUTE(seg_39A9E0_DATA_END - seg_39A9E0_DATA_START);
     }
-    __romPos += SIZEOF(._39A9E0);
-    _39A9E0_ROM_END = __romPos;
-    _39A9E0_VRAM_END = .;
+    __romPos += SIZEOF(.seg_39A9E0);
+    seg_39A9E0_ROM_END = __romPos;
+    seg_39A9E0_VRAM_END = .;
 
     /DISCARD/ :
     {
