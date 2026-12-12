@@ -40,12 +40,12 @@ segments:
   - [4176, c, main]
   - [436944, data]
   - {type: bss, vram: 2148040640}
-- {type: bin, start: 560064, follows_vram: main}
+- {name: seg_88BC0, type: bin, start: 560064, follows_vram: main}
 - name: code_8030CA40
   type: code
   start: 3711856
   vram: 2150681152
   subsegments:
   - [3711856, c, code_8030CA40]
-- {type: bin, start: 3779040}
+- {name: seg_39A9E0, type: bin, start: 3779040}
 - [16777216]

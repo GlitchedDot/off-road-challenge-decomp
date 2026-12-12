@@ -1,0 +1,3 @@
+#include "common.h"
+
+ASM_DEF_PROCESS_OFFROAD_CHECKSUM_DATA
